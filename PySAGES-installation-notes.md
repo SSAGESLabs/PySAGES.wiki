@@ -11,7 +11,7 @@ Collections of recipes for installing [PySAGES](https://github.com/SSAGESLabs/Py
 *Steps:*
  1. Create new conda environment
     ```sh
-    conda activate pysages
+    conda create -n pysages
     ```
  2. Activate your conda environment
     ```sh
