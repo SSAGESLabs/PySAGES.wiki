@@ -240,7 +240,7 @@ module load gcc/10.2.0 cuda/11.2
 
 ### Installation of PySAGES on midway3
 
-This is a summary of [this discussion](https://github.com/SSAGESLabs/PySAGES/discussions/96). 
+This is a summary of [this discussion](https://github.com/SSAGESLabs/PySAGES/discussions/96) and [this discussion](https://github.com/SSAGESLabs/PySAGES/issues/316).
 
 *Steps:*
 1. Load the modules:
@@ -249,14 +249,9 @@ This is a summary of [this discussion](https://github.com/SSAGESLabs/PySAGES/dis
    module load pysages
    ```
 
-2. Then, one can either:
-   1) activate the `pysages` environment that already exists on midway3:
+2. Then, if you want to use your own version of PySAGES, that environment can be cloned an modified with the following:
      ```
-     source activate pysages
-     ```
-   2) if you want to use your own version of PySAGES, that environment can be cloned an modified with the following:
-     ```
-     conda create --clone pysages --name mypysages   # clone the env
+     conda create --clone pysages-0.4.0 --name mypysages   # clone the env
      conda activate mypysages
      cd PySAGES        # move to your local version of github.com/SSAGESLabs/PySAGES
      pip install -e .  # run inside pysages directory to get latest dev in editable mode
